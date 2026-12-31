@@ -1,4 +1,4 @@
-# ACCOUNT_LINES_AUDIT
-Primary: https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/account-methods/account_lines
+# TICKET_OBJECT_AUDIT
+Primary: https://xrpl.org/docs/references/protocol/ledger-data/ledger-object-types/ticket
 Synthetic model, not a live node. Rerun python3 check.py
-Cases: lines_balance, limit_field, peer_field, quality_in, quality_out, freeze_peer
+Cases: ticket_sequence, flags_field, owner_field, ledger_index, previous_txn, previous_ledger
